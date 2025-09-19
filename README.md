@@ -10,6 +10,8 @@ A simple calculator built using Java Swing.
    ```bash
    git clone https://github.com/your-username/Java-Swing-Calculator.git
 2. Compile the code:
+   ```bash
    javac Main.java
 3. Run the program:
+   ```bash
    java Main
